@@ -2,7 +2,7 @@
   <a href="https://8tomiclabs.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/banner-still.webp"><img src="images/banner.svg" width="100%" alt="8tomic labs. Senior engineering. No middle layer. Beside the words, an ink drawing of an engineer lit by a screen, next to a rainy night window."></picture></a>
 </p>
 
-I'm Arpan Mukherjee. I build web, mobile and AI products as [8tomic labs](https://8tomiclabs.com), my one-person software agency. I have 15+ years in software, including as a Director of Engineering and with global teams.
+I'm Arpan Mukherjee. I build web, mobile and AI products as [8tomic labs](https://8tomiclabs.com), my software agency. I have 15+ years in software, including as a Director of Engineering and with global teams.
 
 <p>
   <a href="https://calendly.com/arpan-8tomiclabs-hin9/30min"><img src="images/call.png" height="55" alt="Book a discovery call"></a>
